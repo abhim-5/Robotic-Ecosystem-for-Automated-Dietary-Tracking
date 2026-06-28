@@ -1,6 +1,6 @@
 # Robotic Ecosystem for Automated Dietary Tracking & Preventative Healthcare
 
-**YouTube Links:**
+**Links:**
 - [Working Demo Video](https://youtu.be/QwMyVT-8KPY?si=Mo4RY0cRH1SdrIW0)
 - [PPT](https://docs.google.com/presentation/d/1Fmw8wtiQhUKi0XEeNlZmayT-3h-UXNnG/edit?slide=id.p1#slide=id.p1)
 - [PPT Explanation Video](https://youtu.be/QwMyVT-8KPY?si=ogDcey254EavKRk6)
