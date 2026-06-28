@@ -1,0 +1,78 @@
+description: Ultralytics YOLO11n model trained on /home/abhimanyu/Documents/Coding/AI_PROJECT/FruitDetection-1/data.yaml
+author: Ultralytics
+date: '2026-04-25T14:33:29.411804'
+version: 8.4.41
+license: AGPL-3.0 License (https://ultralytics.com/license)
+docs: https://docs.ultralytics.com
+stride: 32
+task: detect
+batch: 1
+imgsz:
+- 640
+- 640
+names:
+  0: ADDR
+  1: ADDR_PREFIX
+  2: AMOUNT
+  3: AMOUNT_PREFIX
+  4: Apple
+  5: Avocado
+  6: BILLID
+  7: BILLID_PREFIX
+  8: Banana
+  9: CASHIER
+  10: CASHIER_PREFIX
+  11: Coconut
+  12: DATETIME
+  13: DATETIME_PREFIX
+  14: Dragonfruit
+  15: Dua_luoi
+  16: Durian
+  17: FAX
+  18: FAX_PREFIX
+  19: FPRICE
+  20: FPRICE_PREFIX
+  21: Guava
+  22: Jackfruit
+  23: Lychee
+  24: Mango
+  25: Mangosteen
+  26: NUMBER
+  27: NUMBER_PREFIX
+  28: OTHER
+  29: Orange
+  30: PHONE
+  31: PHONE_PREFIX
+  32: PRODUCT_NAME
+  33: PRODUCT_NAME_PREFIX
+  34: Papaya
+  35: Pear
+  36: Pineapple
+  37: Pomegranate
+  38: RECEMONEY
+  39: RECEMONEY_PREFIX
+  40: REMAMONEY
+  41: REMAMONEY_PREFIX
+  42: SHOP_NAME
+  43: SUB_TPRICE
+  44: SUB_TPRICE_PREFIX
+  45: Strawberry
+  46: TAMOUNT
+  47: TAMOUNT_PREFIX
+  48: TDISCOUNT
+  49: TDISCOUNT_PREFIX
+  50: TITLE
+  51: TPRICE
+  52: TPRICE_PREFIX
+  53: UDISCOUNT
+  54: UDISCOUNT_PREFIX
+  55: UNIT
+  56: UNIT_PREFIX
+  57: UPRICE
+  58: UPRICE_PREFIX
+  59: Watermelon
+args:
+  batch: 1
+  half: false
+channels: 3
+end2end: false
