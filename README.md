@@ -1,5 +1,14 @@
 # Robotic Ecosystem for Automated Dietary Tracking & Preventative Healthcare
 
+This project brings together a Raspberry Pi, a camera-based AI model, and a Firebase-connected dashboard to automatically detect food items, estimate nutrition, and support healthier dietary habits.
+
+## Project overview
+- Captures food images using a Raspberry Pi camera
+- Uses an AI model to identify fruits and food items
+- Displays status and results on an OLED screen
+- Sends commands and updates between the Pi and the web dashboard through Firebase
+- Helps users monitor food intake in a simple, automated way
+
 **Links:**
 - [Working Demo Video](https://youtu.be/QwMyVT-8KPY?si=Mo4RY0cRH1SdrIW0)
 - [PPT](https://docs.google.com/presentation/d/1Fmw8wtiQhUKi0XEeNlZmayT-3h-UXNnG/edit?slide=id.p1#slide=id.p1)
